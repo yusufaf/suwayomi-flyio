@@ -8,7 +8,8 @@
     "prepare": "husky"
   },
   "license": "MIT",
-  "packageManager": "pnpm@10.24.0",
+  "packageManager": "bun@1.4.5",
+  "trustedDependencies": [],
   "devDependencies": {
     "@commitlint/cli": "^20.5.3",
     "@commitlint/config-conventional": "^20.5.3",
